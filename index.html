@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Heer Arija - UI/UX Designer &amp; Front-End Developer</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#D8A7B1",
+                        "secondary": "#2C3E50",
+                        "background-light": "#F8F9FA",
+                        "background-dark": "#101322",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-secondary dark:text-gray-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="sticky top-0 z-50 w-full bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-200 dark:border-gray-700 px-6 sm:px-10 lg:px-20 py-3 max-w-7xl mx-auto">
+<div class="flex items-center gap-4 text-secondary dark:text-white">
+<div class="size-6 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M42.4379 44C42.4379 44 36.0744 33.9038 41.1692 24C46.8624 12.9336 42.2078 4 42.2078 4L7.01134 4C7.01134 4 11.6577 12.932 5.96912 23.9969C0.876273 33.9029 7.27094 44 7.27094 44L42.4379 44Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-secondary dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Heer Arija</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-9">
+<a class="text-secondary dark:text-gray-300 text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary" href="#education">Education</a>
+<a class="text-secondary dark:text-gray-300 text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary" href="#experience">Experience</a>
+<a class="text-secondary dark:text-gray-300 text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary" href="#awards">Awards</a>
+<a class="text-secondary dark:text-gray-300 text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary" href="#services">Services</a>
+</div>
+<a class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-4 bg-secondary dark:bg-primary text-background-light text-sm font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 dark:hover:bg-opacity-90" href="#contact">
+<span class="truncate">Contact</span>
+</a>
+</div>
+<div class="md:hidden">
+<button class="text-secondary dark:text-white">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<section class="px-6 sm:px-10 lg:px-20 py-16 sm:py-24 max-w-7xl mx-auto" id="home">
+<div class="@container">
+<div class="flex flex-col gap-10">
+<div class="flex flex-col gap-6 text-center">
+<div class="flex flex-col gap-2">
+<h1 class="text-secondary dark:text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-6xl">Welcome to Heer Arija's Portfolio!</h1>
+<p class="text-secondary/70 dark:text-gray-400 mt-4 max-w-md mx-auto text-lg">Explore my work, experiences, and achievements.</p>
+</div>
+<div class="flex flex-wrap gap-3 justify-center">
+<a class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-6 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90" href="#services">
+<span class="truncate">View My Work</span>
+</a>
+<a class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-6 bg-primary/20 text-primary dark:bg-primary/30 dark:text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-primary/30 dark:hover:bg-primary/40" href="#contact">
+<span class="truncate">Get in Touch</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="px-6 sm:px-10 lg:px-20 py-16 sm:py-24 bg-background-light dark:bg-gray-900/50 max-w-7xl mx-auto w-full my-12 rounded-xl" id="education">
+<h2 class="text-secondary dark:text-white text-3xl font-bold leading-tight tracking-[-0.015em] px-4 pb-8 text-center">Education</h2>
+<div class="grid grid-cols-[40px_1fr] gap-x-4 px-4 max-w-2xl mx-auto">
+<div class="flex flex-col items-center gap-1 pt-3">
+<div class="text-primary"><span class="material-symbols-outlined">school</span></div>
+<div class="w-[1.5px] bg-primary/30 h-2 grow"></div>
+</div>
+<div class="flex flex-1 flex-col pb-8">
+<p class="text-secondary dark:text-white text-base font-medium leading-normal">Master of Science in Human-Computer Interaction</p>
+<p class="text-secondary/70 dark:text-gray-400 text-base font-normal leading-normal">Carnegie Mellon University | 2020 - 2022</p>
+</div>
+<div class="flex flex-col items-center gap-1">
+<div class="text-primary"><span class="material-symbols-outlined">school</span></div>
+</div>
+<div class="flex flex-1 flex-col">
+<p class="text-secondary dark:text-white text-base font-medium leading-normal">Bachelor of Design in Graphic Design</p>
+<p class="text-secondary/70 dark:text-gray-400 text-base font-normal leading-normal">Rhode Island School of Design | 2016 - 2020</p>
+</div>
+</div>
+</section>
+<section class="px-6 sm:px-10 lg:px-20 py-16 sm:py-24 max-w-7xl mx-auto" id="experience">
+<h2 class="text-secondary dark:text-white text-3xl font-bold leading-tight tracking-[-0.015em] px-4 pb-8 text-center">Experience</h2>
+<div class="grid grid-cols-[40px_1fr] gap-x-4 px-4 max-w-3xl mx-auto">
+<div class="flex flex-col items-center gap-1 pt-3">
+<div class="text-primary"><span class="material-symbols-outlined">work</span></div>
+<div class="w-[1.5px] bg-primary/30 h-2 grow"></div>
+</div>
+<div class="flex flex-1 flex-col pb-8">
+<p class="text-secondary dark:text-white text-base font-medium leading-normal">Senior UI/UX Designer</p>
+<p class="text-secondary/70 dark:text-gray-400 text-base font-normal leading-normal">Innovatech Solutions | 2022 - Present</p>
+<p class="text-secondary/70 dark:text-gray-400 mt-2 text-sm">Led the redesign of the main dashboard, improving user engagement by 25%. Collaborated with cross-functional teams to deliver user-centric design solutions.</p>
+</div>
+<div class="flex flex-col items-center gap-1 pt-3">
+<div class="w-[1.5px] bg-primary/30 h-2 grow"></div>
+<div class="text-primary"><span class="material-symbols-outlined">work</span></div>
+<div class="w-[1.5px] bg-primary/30 h-2 grow"></div>
+</div>
+<div class="flex flex-1 flex-col py-8">
+<p class="text-secondary dark:text-white text-base font-medium leading-normal">UX Design Intern</p>
+<p class="text-secondary/70 dark:text-gray-400 text-base font-normal leading-normal">Creative Minds Agency | Summer 2021</p>
+<p class="text-secondary/70 dark:text-gray-400 mt-2 text-sm">Conducted user research and usability testing for a new mobile application, providing key insights that shaped the final product.</p>
+</div>
+<div class="flex flex-col items-center gap-1 pb-3">
+<div class="w-[1.5px] bg-primary/30 h-2 grow"></div>
+<div class="text-primary"><span class="material-symbols-outlined">work</span></div>
+</div>
+<div class="flex flex-1 flex-col pt-8">
+<p class="text-secondary dark:text-white text-base font-medium leading-normal">Freelance Graphic Designer</p>
+<p class="text-secondary/70 dark:text-gray-400 text-base font-normal leading-normal">Self-Employed | 2019 - 2020</p>
+<p class="text-secondary/70 dark:text-gray-400 mt-2 text-sm">Developed brand identities and marketing materials for various small businesses, helping them establish a strong visual presence.</p>
+</div>
+</div>
+</section>
+<section class="px-6 sm:px-10 lg:px-20 py-16 sm:py-24 bg-background-light dark:bg-gray-900/50 max-w-7xl mx-auto w-full my-12 rounded-xl" id="awards">
+<h2 class="text-secondary dark:text-white text-3xl font-bold leading-tight tracking-[-0.015em] px-4 pb-8 text-center">Awards &amp; Certifications</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="flex flex-col items-center text-center p-6 bg-background-light dark:bg-background-dark rounded-lg shadow-sm">
+<div class="p-3 bg-primary/10 dark:bg-primary/20 rounded-full mb-4 text-primary dark:text-white"><span class="material-symbols-outlined text-3xl">emoji_events</span></div>
+<h3 class="text-secondary dark:text-white font-bold mb-1">Webby Award Nominee</h3>
+<p class="text-secondary/70 dark:text-gray-400 text-sm">Best User Interface, 2023</p>
+</div>
+<div class="flex flex-col items-center text-center p-6 bg-background-light dark:bg-background-dark rounded-lg shadow-sm">
+<div class="p-3 bg-primary/10 dark:bg-primary/20 rounded-full mb-4 text-primary dark:text-white"><span class="material-symbols-outlined text-3xl">verified</span></div>
+<h3 class="text-secondary dark:text-white font-bold mb-1">Certified UX Professional</h3>
+<p class="text-secondary/70 dark:text-gray-400 text-sm">Nielsen Norman Group, 2022</p>
+</div>
+<div class="flex flex-col items-center text-center p-6 bg-background-light dark:bg-background-dark rounded-lg shadow-sm">
+<div class="p-3 bg-primary/10 dark:bg-primary/20 rounded-full mb-4 text-primary dark:text-white"><span class="material-symbols-outlined text-3xl">school</span></div>
+<h3 class="text-secondary dark:text-white font-bold mb-1">Dean's List Honoree</h3>
+<p class="text-secondary/70 dark:text-gray-400 text-sm">Carnegie Mellon University, 2021</p>
+</div>
+</div>
+</section>
+<section class="px-6 sm:px-10 lg:px-20 py-16 sm:py-24 max-w-7xl mx-auto" id="services">
+<h2 class="text-secondary dark:text-white text-3xl font-bold leading-tight tracking-[-0.015em] px-4 pb-8 text-center">Services</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="p-8 border border-gray-200 dark:border-gray-700 rounded-lg text-center">
+<div class="inline-block p-4 bg-primary/10 dark:bg-primary/20 rounded-full mb-4 text-primary dark:text-white"><span class="material-symbols-outlined text-4xl">design_services</span></div>
+<h3 class="text-secondary dark:text-white text-xl font-bold mb-2">UI/UX Design</h3>
+<p class="text-secondary/70 dark:text-gray-400">Crafting intuitive and engaging interfaces for web and mobile applications.</p>
+</div>
+<div class="p-8 border border-gray-200 dark:border-gray-700 rounded-lg text-center">
+<div class="inline-block p-4 bg-primary/10 dark:bg-primary/20 rounded-full mb-4 text-primary dark:text-white"><span class="material-symbols-outlined text-4xl">code</span></div>
+<h3 class="text-secondary dark:text-white text-xl font-bold mb-2">Front-End Development</h3>
+<p class="text-secondary/70 dark:text-gray-400">Bringing designs to life with clean, efficient, and responsive code.</p>
+</div>
+<div class="p-8 border border-gray-200 dark:border-gray-700 rounded-lg text-center">
+<div class="inline-block p-4 bg-primary/10 dark:bg-primary/20 rounded-full mb-4 text-primary dark:text-white"><span class="material-symbols-outlined text-4xl">brush</span></div>
+<h3 class="text-secondary dark:text-white text-xl font-bold mb-2">Brand Identity</h3>
+<p class="text-secondary/70 dark:text-gray-400">Creating memorable brand identities that resonate with your audience.</p>
+</div>
+</div>
+</section>
+<section class="px-6 sm:px-10 lg:px-20 py-16 sm:py-24 bg-secondary dark:bg-gray-900 w-full" id="contact">
+<div class="max-w-3xl mx-auto text-center">
+<h2 class="text-white text-3xl font-bold leading-tight tracking-[-0.015em] px-4 pb-4">Let's Connect</h2>
+<p class="text-gray-300 mb-8">Have a project in mind or just want to say hello? Fill out the form below or find me on social media.</p>
+<form class="flex flex-col gap-4 text-left">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div>
+<label class="sr-only" for="name">Name</label>
+<input class="w-full bg-white/10 dark:bg-white/5 border-gray-500 text-white rounded-lg placeholder:text-gray-400 focus:ring-primary focus:border-primary" id="name" placeholder="Your Name" type="text"/>
+</div>
+<div>
+<label class="sr-only" for="email">Email</label>
+<input class="w-full bg-white/10 dark:bg-white/5 border-gray-500 text-white rounded-lg placeholder:text-gray-400 focus:ring-primary focus:border-primary" id="email" placeholder="Your Email" type="email"/>
+</div>
+</div>
+<div>
+<label class="sr-only" for="message">Message</label>
+<textarea class="w-full bg-white/10 dark:bg-white/5 border-gray-500 text-white rounded-lg placeholder:text-gray-400 focus:ring-primary focus:border-primary" id="message" placeholder="Your Message" rows="4"></textarea>
+</div>
+<button class="w-full sm:w-auto mx-auto flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-8 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90" type="submit">
+<span class="truncate">Submit</span>
+</button>
+</form>
+</div>
+</section>
+</main>
+<footer class="bg-background-light dark:bg-background-dark py-8 px-6 sm:px-10 lg:px-20">
+<div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
+<p class="text-sm text-secondary/70 dark:text-gray-400">© 2024 Heer Arija. All rights reserved.</p>
+<div class="flex gap-4">
+<a aria-label="LinkedIn" class="text-secondary/70 dark:text-gray-400 hover:text-primary dark:hover:text-primary" href="#">
+<svg aria-hidden="true" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path></svg>
+</a>
+<a aria-label="GitHub" class="text-secondary/70 dark:text-gray-400 hover:text-primary dark:hover:text-primary" href="#">
+<svg aria-hidden="true" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path clip-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.168 6.839 9.49.5.092.682-.217.682-.482 0-.237-.009-.868-.014-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.031-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.203 2.398.1 2.651.64.7 1.03 1.595 1.03 2.688 0 3.848-2.338 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.001 10.001 0 0022 12c0-5.523-4.477-10-10-10z" fill-rule="evenodd"></path></svg>
+</a>
+<a aria-label="Dribbble" class="text-secondary/70 dark:text-gray-400 hover:text-primary dark:hover:text-primary" href="#">
+<svg aria-hidden="true" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path clip-rule="evenodd" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10c5.51 0 10-4.48 10-10S17.51 2 12 2zm6.6,10.27c-.15-2.06-1.2-3.88-2.73-5.23.47.16.92.38 1.33.67.63.45.92.83 1.4 1.4.48.57.77.94 1.22 1.93-.09.39-.19.78-.32 1.15l-.01.01zM12 4c1.19 0 2.3.29 3.32.82-.48.24-.93.54-1.34.89-.96.82-1.74 2.1-2.11 3.53-.33,1.29-.11,2.5.62,3.58.48.71.93 1.15 1.51 1.72-1.75.29-3.23.16-4.63-.37-.8-.31-1.3-.47-2.07-.47-.41,0-.7.09-1.01.27.02-.17.03-.33.03-.5,0-1.87.82-3.55 2.15-4.72C9.47 6.94 10.66 4 12 4zm-7.94,6.73c.09-.54.18-1.04.3-1.52.28-1.12.63-2.04 1.24-2.96.48-.71,1.02-1.25,1.72-1.72-.25.59-.41,1.25-.41,1.94,0,1.29.54,2.46,1.4,3.32-.45.68-.82,1.45-1.07,2.29-.31,1.04-.31,2.08.02,3.08-1.7-.63-3.03-2.05-3.5-3.83zM12 20c-1.31,0-2.52-.36-3.58-.98.7-.93,1.06-2.1,1.06-3.41,0-.31-.02-.6-.08-.88,1.28.56,2.78.6,4.18.15.5-.16.89-.32,1.39-.51.49-.19.89-.38,1.39-.57,1.08-2.15,1.08-4.49,0-6.63-.3-.6-.67-1.16-1.1-1.68,1.66,1.45,2.71,3.5,2.85,5.81.04.72.01,1.4-.08,2.02-.34,2.33-1.89,4.25-4.03,5.08z" fill-rule="evenodd"></path></svg>
+</a>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</body></html>
